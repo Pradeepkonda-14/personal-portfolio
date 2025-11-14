@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pradeep • Front-End Developer</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="logo" href="#home">Pradeep</a>
+        <nav class="site-nav" aria-label="Primary">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="menu">
+            <span class="sr-only">Toggle navigation</span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul id="menu" aria-expanded="false">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li>
+              <button class="theme-toggle" aria-label="Toggle theme">
+                🌙
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Front-End Developer</p>
+            <h1>
+              Designing delightful digital experiences with clean, performant
+              code.
+            </h1>
+            <p class="lead">
+              I’m Pradeep, a developer blending design thinking with modern web
+              technologies to craft responsive, accessible, and scalable user
+              interfaces.
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="#projects">View Projects</a>
+              <a class="btn ghost" href="#contact">Let's Collaborate</a>
+            </div>
+            <ul class="hero-stats">
+              <li>
+                <strong>4+</strong>
+                <span>Years experience</span>
+              </li>
+              <li>
+                <strong>25+</strong>
+                <span>Projects shipped</span>
+              </li>
+              <li>
+                <strong>5</strong>
+                <span>Happy teams</span>
+              </li>
+            </ul>
+          </div>
+          <div class="hero-card">
+            <div class="card">
+              <p class="card-title">Currently exploring</p>
+              <p class="card-body">Micro-interactions & Web Animations</p>
+            </div>
+            <div class="card">
+              <p class="card-title">Toolbox</p>
+              <p class="card-body">React • TypeScript • GSAP • Figma</p>
+            </div>
+            <div class="badge">Available for freelance work</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container split">
+          <div>
+            <p class="eyebrow">About</p>
+            <h2>Human-centered design meets engineering rigor.</h2>
+          </div>
+          <div>
+            <p>
+              I craft interfaces that feel intuitive and stay accessible across
+              devices. My process balances rapid prototyping with thoughtful
+              iteration to deliver experiences users love.
+            </p>
+            <p>
+              Outside coding, I mentor budding developers and contribute to open
+              source design tooling.
+            </p>
+            <a class="link" href="resume.pdf" target="_blank" rel="noreferrer"
+              >Download résumé →</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section muted">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Skills</p>
+            <h2>Full-stack of front-end expertise.</h2>
+          </div>
+          <div class="skill-grid">
+            <article>
+              <h3>Interface Engineering</h3>
+              <p>
+                Semantic HTML, CSS architecture, responsive layouts, design
+                systems, accessibility (WCAG).
+              </p>
+            </article>
+            <article>
+              <h3>Modern JavaScript</h3>
+              <p>
+                ES2023+, TypeScript, React, Next.js, state management, testing
+                with Vitest/Jest.
+              </p>
+            </article>
+            <article>
+              <h3>Performance</h3>
+              <p>
+                Core Web Vitals, bundle optimization, lazy loading, code
+                splitting.
+              </p>
+            </article>
+            <article>
+              <h3>Collaboration</h3>
+              <p>
+                Cross-functional leadership, agile workflows, stakeholder
+                communication, mentoring.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Projects</p>
+            <h2>Selected work.</h2>
+          </div>
+          <div class="project-grid">
+            <article class="project-card">
+              <div class="project-info">
+                <p class="project-label">E-commerce redesign</p>
+                <h3>Pulse Gear</h3>
+                <p>
+                  Rebuilt storefront with headless CMS, boosting conversion by
+                  32% via dynamic content and optimized checkout.
+                </p>
+                <ul>
+                  <li>Next.js</li>
+                  <li>Stripe</li>
+                  <li>Sanity</li>
+                </ul>
+              </div>
+              <a class="btn ghost" href="#" aria-label="View Pulse Gear case study"
+                >Case Study</a
+              >
+            </article>
+            <article class="project-card">
+              <div class="project-info">
+                <p class="project-label">Data storytelling</p>
+                <h3>ClimaLens</h3>
+                <p>
+                  Interactive climate dashboard turning complex datasets into
+                  digestible insights with buttery-smooth animations.
+                </p>
+                <ul>
+                  <li>React</li>
+                  <li>D3.js</li>
+                  <li>GSAP</li>
+                </ul>
+              </div>
+              <a class="btn ghost" href="#" aria-label="View ClimaLens case study"
+                >Case Study</a
+              >
+            </article>
+            <article class="project-card">
+              <div class="project-info">
+                <p class="project-label">Internal tooling</p>
+                <h3>OpsFlow</h3>
+                <p>
+                  Built a design system-driven dashboard that slashed onboarding
+                  time by 50% through automation and reusable UI kits.
+                </p>
+                <ul>
+                  <li>Vue</li>
+                  <li>TypeScript</li>
+                  <li>Storybook</li>
+                </ul>
+              </div>
+              <a class="btn ghost" href="#" aria-label="View OpsFlow case study"
+                >Case Study</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="section muted">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Testimonials</p>
+            <h2>Trusted by product teams.</h2>
+          </div>
+          <div class="testimonial-grid">
+            <figure>
+              <blockquote>
+                “Pradeep translated vague concepts into cohesive experiences that
+                delighted our customers.”
+              </blockquote>
+              <figcaption>— Aisha Khan, Product Lead @ Loop</figcaption>
+            </figure>
+            <figure>
+              <blockquote>
+                “Our dashboards load 40% faster and look twice as polished. He’s
+                our go-to front-end partner.”
+              </blockquote>
+              <figcaption>— Mateo Cruz, CTO @ NovaOps</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container split contact">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Let’s build something exceptional.</h2>
+            <p>
+              Share a bit about your project and I’ll get back within two
+              business days.
+            </p>
+            <ul class="contact-links">
+              <li>
+                <a href="mailto:hello@pradeep.dev">hello@pradeep.dev</a>
+              </li>
+              <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+              <li>
+                <a href="https://www.linkedin.com" target="_blank" rel="noreferrer"
+                  >LinkedIn</a
+                >
+              </li>
+            </ul>
+          </div>
+          <form class="contact-form" novalidate>
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input
+                type="email"
+                name="email"
+                placeholder="your@email.com"
+                required
+              />
+            </label>
+            <label>
+              Project details
+              <textarea
+                name="message"
+                rows="4"
+                placeholder="Describe your goals..."
+                required
+              ></textarea>
+            </label>
+            <button class="btn primary" type="submit">Send message</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Pradeep. Crafted with purpose.</p>
+        <a class="link" href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
+
